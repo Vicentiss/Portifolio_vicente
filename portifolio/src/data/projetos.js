@@ -13,5 +13,18 @@ export const projetos = [{
     detalhes: 'Outro projeto',
     tecnologias: ['HTML', 'CSS'],
     repositorio: 'https://github.com/Rul3ss/Jdev/'
-}
-]
+},{
+    id:3,
+    titulo: 'Outro projeto',
+    descriçao: 'Outro projeto',
+    detalhes: 'Outro projeto',
+    tecnologias: ['HTML', 'CSS'],
+    repositorio: 'https://github.com/Rul3ss/Jdev/'
+},{
+    id:4,
+    titulo: 'Outro projeto',
+    descriçao: 'Outro projeto',
+    detalhes: 'Outro projeto',
+    tecnologias: ['HTML', 'CSS'],
+    repositorio: 'https://github.com/Rul3ss/Jdev/'
+}]
