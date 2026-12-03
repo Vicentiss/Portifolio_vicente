@@ -98,16 +98,16 @@
      ProjetoDetalhe), bolinha do status do Hero, filtro ativo
      (FiltroTecnologias), botão de topo (BotaoTopo), palavra colorida da chamada
      (Home) e o link "pular para o conteúdo" (App). */
-  --destaque: #5eead4;
+  --destaque: #f80606;
   /* COR PRINCIPAL AO PASSAR O MOUSE (mais clara). Mudar altera: botão primário
      e botão de topo com o mouse em cima, e qualquer link (a:hover). */
-  --destaque-hover: #99f6e4;
+  --destaque-hover: #f80606;
   /* COR PRINCIPAL QUANDO USADA EM TEXTO E LINHAS (no tema claro é mais escura,
      para dar contraste). Mudar altera: links, ponto colorido do logo, do nome
      (Hero) e dos títulos de seção, etiqueta-secao ("01 / sobre"), "//" do
      cargo, link ativo do menu, anel de foco do teclado, spinner, ícone de
      sucesso e endereço da rota. */
-  --destaque-texto: #5eead4;
+  --destaque-texto: #f80606;
   /* COR DO TEXTO QUE FICA SOBRE A COR PRINCIPAL. Mudar altera: letras (e
      ícones) do botão primário, do filtro ativo, do botão de topo e do link
      "pular para o conteúdo". */
@@ -119,7 +119,7 @@
   /* BORDA NA COR PRINCIPAL (meio transparente). Mudar altera a borda de: link
      ativo do menu (Header), curtir ativo (CardProjeto) e mensagem de sucesso
      (Contato). */
-  --destaque-borda: rgba(94, 234, 212, 0.45);
+  --destaque-borda: rgb(250, 2, 2);
 
   /* ---- BORDAS ---- */
   /* BORDA DISCRETA. Mudar altera as linhas finas: contorno dos cartões, linha
@@ -134,7 +134,7 @@
   /* ---- ERRO (vermelho) ---- */
   /* VERMELHO DE ERRO (forte). Mudar altera a borda do campo inválido e o texto
      de erro que aparece embaixo dele (CampoFormulario, aula 33). */
-  --erro: #fb7185;
+  --erro: #7b369b;
   /* TEXTO DO ALERTA DE ERRO. Mudar altera a cor das letras do alerta vermelho
      (MensagemErro, aula 35; erro do Contato, aula 33). */
   --erro-texto: #fda4af;
@@ -166,9 +166,9 @@
   /* ---- ETIQUETAS (Badge) ---- */
   /* ETIQUETA TEAL: cor do texto. Mudar altera o texto das etiquetas com
      cor="teal" (Badge, aula 29). Em data/tecnologias.js, hoje só React é teal. */
-  --etiqueta-teal-cor: #5eead4;
+  --etiqueta-teal-cor: #ff0000;
   /* ETIQUETA TEAL: cor da borda (Badge com cor="teal", aula 29). */
-  --etiqueta-teal-borda: rgba(94, 234, 212, 0.45);
+  --etiqueta-teal-borda: rgba(234, 94, 94, 0.45);
   /* ETIQUETA TEAL: cor do fundo (Badge com cor="teal", aula 29). */
   --etiqueta-teal-fundo: rgba(94, 234, 212, 0.1);
   /* ETIQUETA ÂMBAR: cor do texto. Mudar altera as etiquetas com cor="ambar"
@@ -204,8 +204,8 @@
      "Vamos conversar" (chamada da Home) e cartões com cartao--brilho (Contato,
      ProjetoDetalhe). A janela de código do Hero tem o mesmo brilho, mas com cor
      fixa. */
-  --brilho: 0 0 0 1px rgba(94, 234, 212, 0.22),
-    0 30px 70px -30px rgba(94, 234, 212, 0.4);
+  --brilho: 0 0 0 1px rgba(234, 94, 94, 0.22),
+    0 30px 70px -30px rgba(234, 94, 94, 0.4)
   /* BRILHO EM VOLTA DO BOTÃO PRIMÁRIO. Mudar altera a luz embaixo de: botão
      primário (Button, Hero...), filtro ativo (FiltroTecnologias) e botão de
      topo (BotaoTopo). */
@@ -232,8 +232,8 @@
 
   /* ---- COR PRINCIPAL (teal) E BOTÕES ---- */
   /* --destaque: no claro é um teal um pouco mais forte, para aparecer no fundo branco */
-  --destaque: #2dd4bf;
-  --destaque-hover: #5eead4;
+  --destaque: #d42d2d;
+  --destaque-hover: #ea5e5e;
   /* --destaque-texto: no claro é um teal ESCURO, senão o texto some no fundo claro */
   --destaque-texto: #0f766e;
   /* --botao-texto: texto escuro sobre o teal */
@@ -278,11 +278,11 @@
 
   /* ---- SOMBRAS E BRILHOS ---- */
   /* --sombra-cartao: sombra mais leve e azulada para o fundo claro */
-  --sombra-cartao: 0 24px 60px -30px rgba(15, 59, 64, 0.3);
-  --brilho: 0 0 0 1px rgba(15, 118, 110, 0.25),
-    0 30px 70px -30px rgba(15, 118, 110, 0.35);
-  --brilho-botao: 0 0 0 1px rgba(15, 118, 110, 0.3),
-    0 16px 40px -18px rgba(15, 118, 110, 0.5);
+  --sombra-cartao: 0 24px 60px -30px rgba(64, 15, 15, 0.3);
+  --brilho: 0 0 0 1px rgba(118, 15, 15, 0.25),
+    0 30px 70px -30px rgba(118, 15, 15, 0.35);
+  --brilho-botao: 0 0 0 1px rgba(118, 15, 15, 0.3),
+    0 16px 40px -18px rgba(118, 15, 15, 0.5);
 }
 
 /* 2. BASE ------------------------------------------------------------------ */
@@ -1237,8 +1237,8 @@ main > .secao:last-child {
   background: #121826;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 20px;
-  box-shadow: 0 0 0 1px rgba(94, 234, 212, 0.22),
-    0 30px 70px -30px rgba(94, 234, 212, 0.4);
+  box-shadow: 0 0 0 1px rgba(234, 94, 94, 0.22),
+    0 30px 70px -30px rgba(234, 94, 94, 0.4);
 }
 
 /* .janela__topo
