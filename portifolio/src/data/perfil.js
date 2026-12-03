@@ -5,7 +5,7 @@ export const perfil = {
     cidade: 'Cruz das Almas',
     email: 'noceravicente771@gmail.com',
     resumo: 'estou aprendendo Html, Css e Jsx',
-    habilidades: ['react','html'],
+    habilidades: ['React','HTML', 'CSS', 'Bootstrap','Javascript', 'Git' ],
     formacao: [
     {
       id: 1,

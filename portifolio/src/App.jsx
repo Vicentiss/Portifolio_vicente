@@ -1,3 +1,4 @@
+import { iconesHabilidades } from './components/Icones/Icones.jsx'
 import { perfil } from './data/perfil.js'
 import { projetos } from './data/projetos.js'
 import { coresDasTecnologias } from './data/tecnologias.js'
@@ -40,7 +41,7 @@ return (
                 {perfil.habilidades.map((habilidade) => (
                   <Badge
                     key={habilidade}
-                    texto={habilidade}
+                    texto={<>{iconesHabilidades[habilidade]} {habilidade}</>}
                     cor={coresDasTecnologias[habilidade]}
                   />
                 ))}
