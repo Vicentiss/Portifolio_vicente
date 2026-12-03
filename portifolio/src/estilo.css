@@ -156,7 +156,7 @@
   /* ---- DECORAÇÕES DE FUNDO ---- */
   /* COR DO BRILHO no canto do topo. Mudar altera o degradê (da cor até --fundo)
      do Hero (aula 29), do CabecalhoPagina e da NotFound (aula 32). */
-  --degrade-hero: #10303a;
+  --degrade-hero: #d11d1d;
   /* COR DO "</>" GIGANTE quase invisível no fundo do Hero (Hero, aula 29). */
   --glifo: rgba(94, 234, 212, 0.05);
   /* FUNDO DO BLOCO "VAMOS CONVERSAR" (chamada da Home, aula 30). No tema claro
@@ -173,11 +173,11 @@
   --etiqueta-teal-fundo: rgba(94, 234, 212, 0.1);
   /* ETIQUETA ÂMBAR: cor do texto. Mudar altera as etiquetas com cor="ambar"
      (Badge, aula 29). Em data/tecnologias.js, HTML e JavaScript. */
-  --etiqueta-ambar-cor: #fbbf77;
+  --etiqueta-ambar-cor: #ff0202;
   /* ETIQUETA ÂMBAR: cor da borda (Badge com cor="ambar", aula 29). */
-  --etiqueta-ambar-borda: rgba(251, 191, 119, 0.45);
+  --etiqueta-ambar-borda: rgba(214, 54, 42, 0.45)
   /* ETIQUETA ÂMBAR: cor do fundo (Badge com cor="ambar", aula 29). */
-  --etiqueta-ambar-fundo: rgba(251, 191, 119, 0.1);
+  --etiqueta-ambar-fundo: rgba(0, 0, 0, 0.1);
   /* ETIQUETA VIOLETA: cor do texto. Mudar altera as etiquetas com cor="violeta"
      (Badge, aula 29). Em data/tecnologias.js, CSS. */
   --etiqueta-violeta-cor: #c4b5fd;
@@ -187,13 +187,13 @@
   --etiqueta-violeta-fundo: rgba(196, 181, 253, 0.1);
   /* ETIQUETA NEUTRA: cor do texto. Mudar altera as etiquetas sem cor definida
      (Badge, aula 29), pois a etiqueta padrão é a neutra. */
-  --etiqueta-neutra-cor: #e6eaf2;
+  --etiqueta-neutra-cor: #ff0202;
   /* ETIQUETA NEUTRA: cor da borda (Badge sem cor, aula 29). */
-  --etiqueta-neutra-borda: rgba(255, 255, 255, 0.18);
+  --etiqueta-neutra-borda: rgba(214, 54, 42, 0.45);
   /* FUNDO CLARINHO TRANSPARENTE usado nas etiquetas neutras (Badge) e também no
      fundo do botão de tema e de menu (Header), dos filtros (FiltroTecnologias)
      e do status do Hero. */
-  --etiqueta-neutra-fundo: rgba(255, 255, 255, 0.04);
+  --etiqueta-neutra-fundo: rgba(0, 0, 0, 0.1);
 
   /* ---- SOMBRAS E BRILHOS ---- */
   /* SOMBRA DOS CARTÕES. Mudar altera a sombra de baixo de: Card/CardProjeto
